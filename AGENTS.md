@@ -14,7 +14,7 @@ GitHub Actions 按分钟收费，2026 年 12 月已超过 140 美元。每次提
    - 上线、生成正式产物、用到正式环境密钥的步骤**不能放到负责人的 Mac 上**：留在 GitHub 托管机，或项目原本就用来上线的服务器检查程序（例如华开的 `noku-xtzw`、ilos 的服务器）。
    - 新项目要用 Mac 检查程序时，在 Mac 上运行 `~/.noku-runners/add-repo.sh <项目名> 2`（nokuinc 是个人账号，不能设全账号共用的检查程序，只能按项目安装）。
 5. **在送审说明里写清楚本地测了什么**（跑了哪些测试、结果如何）。
-6. **只改说明文件不触发上线。** `AGENTS.md`、`CLAUDE.md`、`.github/pull_request_template.md` 已从推送触发的上线流程中排除；新增上线流程时也要排除它们。
+6. **只改说明文件不触发上线。** `AGENTS.md`、`CLAUDE.md`、`.github/pull_request_template.md` 已从推送触发的 GitHub Actions 上线流程中排除；新增上线流程时也要排除它们。GitHub 以外的自动上线（如 Vercel）不受影响，见各项目说明。
 
 ### 本项目（webrtc-build）
 - 这是**公开仓库**，任何人都能提交改动，**绝不能**使用负责人的 Mac 或其他自托管检查程序，全部检查留在 GitHub 托管机。
